@@ -27,15 +27,7 @@ Halt_Condition: Undefined
 
 ---
 
-## COMPUTATIONAL ENGINE
 
-<div align="center">
-
-![Turing Machine](./assets/turing-machine.svg)
-
-</div>
-
----
 
 
 ## 02 // INSTRUCTION SET
