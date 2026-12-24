@@ -69,22 +69,30 @@ Halt_Condition: Undefined
 
 ---
 
+
 ## 03 // STATE TRANSITIONS
 
-```text
-┌──────────┐       ┌──────────┐
-│  LEARN   │──────▶│   CODE   │
-└──────────┘       └──────────┘
-      ▲                  │
-      │                  ▼
-┌──────────┐       ┌──────────┐
-│  BUILD   │◀──────│   TEST   │
-└──────────┘       └──────────┘
+<div align="center">
 
-     EXECUTION LOOP: ACTIVE
-```
+![State Transition System](./assets/state-diagram.svg)
+
+</div>
+
+| State | Operation | Description |
+|:-----:|-----------|-------------|
+| q0 | LEARN | Acquire new knowledge |
+| q1 | CODE | Transform ideas into programs |
+| q2 | TEST | Debug and validate functionality |
+| q3 | BUILD | Deliver working solutions |
+
+`EXECUTION LOOP: ACTIVE`
 
 ---
+
+
+
+
+
 
 ## 04 // EXECUTED PROGRAMS
 
