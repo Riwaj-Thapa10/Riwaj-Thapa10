@@ -1,0 +1,150 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="340"
+     viewBox="0 0 1000 340">
+
+  <defs>
+    <pattern id="grid" width="30" height="30"
+             patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30"
+            fill="none"
+            stroke="#252525"
+            stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="340"
+        rx="10" fill="#0D0D0D"/>
+
+  <rect width="1000" height="340"
+        fill="url(#grid)"/>
+
+  <!-- Machine identity -->
+  <text x="30" y="30"
+        fill="#888888"
+        font-family="monospace"
+        font-size="13">
+    MACHINE_ID: RIWAJ-010
+  </text>
+
+  <text x="970" y="30"
+        text-anchor="end"
+        fill="#888888"
+        font-family="monospace"
+        font-size="13">
+    SYSTEM: ONLINE
+  </text>
+
+  <!-- Main heading -->
+  <text x="500" y="100"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="16"
+        letter-spacing="7"
+        fill="#AAAAAA">
+    COMPUTATIONAL IDENTITY
+  </text>
+
+  <text x="500" y="165"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="64"
+        font-weight="bold"
+        letter-spacing="5"
+        fill="#FFFFFF">
+    RIWAJ THAPA
+  </text>
+
+  <text x="500" y="198"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="17"
+        fill="#AAAAAA">
+    INPUT → PROCESS → OUTPUT
+  </text>
+
+  <!-- Computational tape -->
+  <g transform="translate(230 245)"
+     fill="#151515"
+     stroke="#777777">
+
+    <rect x="0" width="60" height="50"/>
+    <rect x="60" width="60" height="50"/>
+    <rect x="120" width="60" height="50"/>
+    <rect x="180" width="60" height="50"/>
+    <rect x="240" width="60" height="50"/>
+    <rect x="300" width="60" height="50"/>
+    <rect x="360" width="60" height="50"/>
+    <rect x="420" width="60" height="50"/>
+    <rect x="480" width="60" height="50"/>
+
+  </g>
+
+  <!-- Binary symbols -->
+  <g fill="#FFFFFF"
+     font-family="monospace"
+     font-size="23"
+     text-anchor="middle">
+
+    <text x="260" y="278">0</text>
+    <text x="320" y="278">1</text>
+    <text x="380" y="278">1</text>
+    <text x="440" y="278">0</text>
+    <text x="500" y="278">1</text>
+    <text x="560" y="278">0</text>
+    <text x="620" y="278">1</text>
+    <text x="680" y="278">0</text>
+    <text x="740" y="278">□</text>
+
+  </g>
+
+  <!-- Animated machine head -->
+  <g>
+    <rect x="230" y="245"
+          width="60" height="50"
+          fill="#FFFFFF"
+          fill-opacity="0.15"
+          stroke="#FFFFFF"
+          stroke-width="2"/>
+
+    <rect x="235" y="216"
+          width="50" height="22"
+          rx="3" fill="#FFFFFF"/>
+
+    <text x="260" y="231"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="12"
+          fill="#000000">
+      HEAD
+    </text>
+
+    <path d="M260 238V245"
+          stroke="#FFFFFF"
+          stroke-width="2"/>
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0 0;60 0;120 0;180 0;240 0;300 0;360 0;420 0;480 0;420 0;360 0;300 0;240 0;180 0;120 0;60 0;0 0"
+      dur="10s"
+      calcMode="discrete"
+      repeatCount="indefinite"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="500" y="322"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="13"
+        letter-spacing="3"
+        fill="#AAAAAA">
+    CONTINUOUS EXECUTION_
+    <animate attributeName="opacity"
+             values="1;0.4;1"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </text>
+
+</svg>
