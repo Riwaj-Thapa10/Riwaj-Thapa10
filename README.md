@@ -1,15 +1,13 @@
 
 <div align="center">
 
-# R I W A J &nbsp; T H A P A
 
-`COMPUTATIONAL IDENTITY // MACHINE_010`
+<div align="center">
 
-**INPUT → PROCESS → OUTPUT**
+![Turing Machine Banner](./assets/banner.svg)
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</div>
 
-`SYSTEM STATUS: OPERATIONAL`
 
 </div>
 
