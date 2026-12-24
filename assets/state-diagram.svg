@@ -1,0 +1,148 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="440"
+     viewBox="0 0 1000 440">
+
+  <defs>
+    <pattern id="grid" width="25" height="25"
+             patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25"
+            fill="none" stroke="#252525"/>
+    </pattern>
+
+    <marker id="arrow" markerWidth="10"
+            markerHeight="10" refX="9" refY="5"
+            orient="auto">
+      <path d="M0 0L9 5L0 10Z" fill="#AAAAAA"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="440"
+        rx="10" fill="#0D0D0D"/>
+
+  <rect width="1000" height="440"
+        fill="url(#grid)"/>
+
+  <g font-family="monospace">
+
+    <!-- Heading -->
+    <text x="30" y="30"
+          font-size="13" fill="#888">
+      TM-010 // STATE ENGINE
+    </text>
+
+    <text x="500" y="75"
+          text-anchor="middle"
+          font-size="24"
+          letter-spacing="4"
+          fill="#FFF">
+      STATE TRANSITION SYSTEM
+    </text>
+
+    <!-- Transition arrows -->
+    <g fill="none" stroke="#AAA"
+       stroke-width="2"
+       marker-end="url(#arrow)">
+
+      <path d="M215 170H435"/>
+      <path d="M565 170H785"/>
+      <path d="M850 235Q850 340 565 340"/>
+      <path d="M435 340Q150 340 150 235"/>
+
+    </g>
+
+    <!-- Transition labels -->
+    <g fill="#AAA" font-size="13"
+       text-anchor="middle">
+
+      <text x="325" y="155">KNOWLEDGE</text>
+      <text x="675" y="155">COMPILE</text>
+      <text x="760" y="320">SUCCESS</text>
+      <text x="240" y="320">ITERATE</text>
+
+    </g>
+
+    <!-- State q0 -->
+    <g>
+      <circle cx="150" cy="170" r="65"
+              fill="#151515" stroke="#777"
+              stroke-width="2">
+        <animate attributeName="fill"
+          values="#444;#151515;#151515;#151515;#444"
+          dur="8s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <text x="150" y="165" text-anchor="middle"
+            font-size="25" fill="#FFF">q0</text>
+
+      <text x="150" y="190" text-anchor="middle"
+            font-size="15" fill="#CCC">LEARN</text>
+    </g>
+
+    <!-- State q1 -->
+    <g>
+      <circle cx="500" cy="170" r="65"
+              fill="#151515" stroke="#777"
+              stroke-width="2">
+        <animate attributeName="fill"
+          values="#151515;#444;#151515;#151515;#151515"
+          dur="8s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <text x="500" y="165" text-anchor="middle"
+            font-size="25" fill="#FFF">q1</text>
+
+      <text x="500" y="190" text-anchor="middle"
+            font-size="15" fill="#CCC">CODE</text>
+    </g>
+
+    <!-- State q2 -->
+    <g>
+      <circle cx="850" cy="170" r="65"
+              fill="#151515" stroke="#777"
+              stroke-width="2">
+        <animate attributeName="fill"
+          values="#151515;#151515;#444;#151515;#151515"
+          dur="8s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <text x="850" y="165" text-anchor="middle"
+            font-size="25" fill="#FFF">q2</text>
+
+      <text x="850" y="190" text-anchor="middle"
+            font-size="15" fill="#CCC">TEST</text>
+    </g>
+
+    <!-- State q3 -->
+    <g>
+      <circle cx="500" cy="340" r="65"
+              fill="#151515" stroke="#777"
+              stroke-width="2">
+        <animate attributeName="fill"
+          values="#151515;#151515;#151515;#444;#151515"
+          dur="8s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <text x="500" y="335" text-anchor="middle"
+            font-size="25" fill="#FFF">q3</text>
+
+      <text x="500" y="360" text-anchor="middle"
+            font-size="15" fill="#CCC">BUILD</text>
+    </g>
+
+    <!-- Footer -->
+    <text x="500" y="425"
+          text-anchor="middle"
+          font-size="12"
+          letter-spacing="3"
+          fill="#AAA">
+      EXECUTION LOOP ACTIVE // NO HALT
+    </text>
+
+  </g>
+</svg>
