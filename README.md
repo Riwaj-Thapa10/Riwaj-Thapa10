@@ -37,37 +37,55 @@ Halt_Condition: Undefined
 
 ---
 
+
 ## 02 // INSTRUCTION SET
 
-### Programming Languages
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=js,c,cpp,python,ts&theme=dark)
+![Instruction Set](./assets/tech-stack.svg)
 
-### Frontend Development
+</div>
+
+### 01 / Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark)
+
+### 02 / Frontend Engine
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap&theme=dark)
 
-### Backend Development
+### 03 / Backend Engine
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nextjs&theme=dark)
 
-### Database Systems
+### 04 / Database Systems
 
-![Database](https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark)
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark)
 
-### Development Environment
+### 05 / Development Tools
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark)
 
-### Deployment and Cloud
+### 06 / Cloud and Deployment
 
-![Cloud](https://skillicons.dev/icons?i=vercel,netlify,cloudflare,docker&theme=dark)
+![Cloud](https://skillicons.dev/icons?i=vercel,netlify,docker,cloudflare&theme=dark)
 
-### Operating Systems
+### 07 / System Environment
 
-![OS](https://skillicons.dev/icons?i=windows,linux,ubuntu&theme=dark)
+![Systems](https://skillicons.dev/icons?i=windows,linux,ubuntu&theme=dark)
+
+### 08 / Design Modules
+
+![Design](https://skillicons.dev/icons?i=figma&theme=dark)
+
+<div align="center">
+
+`INSTRUCTION SET // CONTINUOUS EXPANSION`
+
+</div>
 
 ---
+
 
 
 ## 03 // STATE TRANSITIONS
