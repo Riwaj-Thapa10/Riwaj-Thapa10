@@ -1,0 +1,157 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="300"
+     viewBox="0 0 1000 300">
+
+  <defs>
+    <pattern id="grid" width="25" height="25"
+             patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25"
+            fill="none" stroke="#252525"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="300"
+        rx="10" fill="#0D0D0D"/>
+
+  <rect width="1000" height="300"
+        fill="url(#grid)"/>
+
+  <g font-family="monospace">
+
+    <text x="30" y="30"
+          fill="#888" font-size="13">
+      TM-010 // EXECUTION ENGINE
+    </text>
+
+    <text x="970" y="30"
+          text-anchor="end"
+          fill="#AAA" font-size="13">
+      STATUS: RUNNING
+    </text>
+
+    <text x="500" y="70"
+          text-anchor="middle"
+          font-size="24" fill="#FFF"
+          letter-spacing="4">
+      COMPUTATIONAL TAPE
+    </text>
+
+    <!-- Tape cells -->
+
+    <g fill="#151515" stroke="#777">
+      <rect x="180" y="135" width="80" height="65"/>
+      <rect x="260" y="135" width="80" height="65"/>
+      <rect x="340" y="135" width="80" height="65"/>
+      <rect x="420" y="135" width="80" height="65"/>
+      <rect x="500" y="135" width="80" height="65"/>
+      <rect x="580" y="135" width="80" height="65"/>
+      <rect x="660" y="135" width="80" height="65"/>
+      <rect x="740" y="135" width="80" height="65"/>
+    </g>
+
+    <!-- Animated binary inversion -->
+
+    <g fill="#FFF" font-size="28"
+       text-anchor="middle">
+
+      <text x="220" y="177">1
+        <animate attributeName="opacity"
+          values="1;0;0" keyTimes="0;0.1;1"
+          dur="12s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </text>
+
+      <text x="220" y="177" opacity="0">0
+        <animate attributeName="opacity"
+          values="0;1;1" keyTimes="0;0.1;1"
+          dur="12s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </text>
+
+      <text x="300" y="177">0
+        <animate attributeName="opacity"
+          values="1;0;0" keyTimes="0;0.2;1"
+          dur="12s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </text>
+
+      <text x="300" y="177" opacity="0">1
+        <animate attributeName="opacity"
+          values="0;1;1" keyTimes="0;0.2;1"
+          dur="12s" calcMode="discrete"
+          repeatCount="indefinite"/>
+      </text>
+
+      <text x="380" y="177">1</text>
+      <text x="460" y="177">1</text>
+      <text x="540" y="177">0</text>
+      <text x="620" y="177">0</text>
+      <text x="700" y="177">1</text>
+      <text x="780" y="177">0</text>
+
+    </g>
+
+    <!-- Moving read/write head -->
+
+    <g>
+      <rect x="180" y="135"
+            width="80" height="65"
+            fill="#FFF" fill-opacity="0.12"
+            stroke="#FFF" stroke-width="2"/>
+
+      <rect x="190" y="100"
+            width="60" height="25"
+            rx="3" fill="#FFF"/>
+
+      <text x="220" y="117"
+            text-anchor="middle"
+            font-size="12" fill="#000">
+        HEAD
+      </text>
+
+      <path d="M220 125V135"
+            stroke="#FFF" stroke-width="2"/>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0 0;80 0;160 0;240 0;320 0;400 0;480 0;560 0"
+        dur="12s"
+        calcMode="discrete"
+        repeatCount="indefinite"/>
+    </g>
+
+    <!-- Machine information -->
+
+    <text x="180" y="240"
+          font-size="13" fill="#AAA">
+      STATE: q0
+    </text>
+
+    <text x="500" y="240"
+          text-anchor="middle"
+          font-size="13" fill="#AAA">
+      ALPHABET: {0,1}
+    </text>
+
+    <text x="820" y="240"
+          text-anchor="end"
+          font-size="13" fill="#AAA">
+      DIRECTION: RIGHT
+    </text>
+
+    <text x="500" y="280"
+          text-anchor="middle"
+          font-size="14"
+          letter-spacing="4"
+          fill="#FFF">
+      READ // WRITE // MOVE
+      <animate attributeName="opacity"
+               values="1;0.4;1"
+               dur="2s"
+               repeatCount="indefinite"/>
+    </text>
+
+  </g>
+</svg>
